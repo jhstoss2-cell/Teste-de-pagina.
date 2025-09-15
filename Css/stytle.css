@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --BG-color: #5d4e4e;
+    --bd-color: #ffffff;
+}
+body{    
+    background: var(--BG-color);
+    color: aliceblue;
+    text-align: center;    
+    margin-top: 20px;
+}        
+.cabecario{ 
+    position: fixed;
+    margin-top: -20px;
+    margin-bottom: 20px;       
+    background-color: aqua;    
+}
+.menu{
+    max-width: 1280px;
+    
+    height: 40px;
+    display: flex;        
+    align-items: center;    
+}
+.menu ul{    
+    display: flex;
+    
+    gap: 10px;
+    list-style: none;
+    
+}
+.menu ul li a{
+    text-decoration: none;
+    
+
+}
+.menu ul li a:hover{
+    background-color: #00000063;
+    text-transform: uppercase;
+    color: var(--bd-color);
+    padding: 5px;
+    border-radius: 5px;
+}
+/*conteudo da pagina*/
+img{
+    
+    margin: 200px;
+    width: 250px;
+    align-items: center;
+}
